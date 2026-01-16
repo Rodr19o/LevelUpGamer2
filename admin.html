@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Administrador - Level Up Gamer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<body>
+  
+<script>
+  if (localStorage.getItem("admin") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+<header>
+  <div class="header-top">
+    <h1>ADMINISTRADOR</h1>
+    <nav>
+      <a href="index.html">Volver a tienda</a>
+    </nav>
+  </div>
+</header>
+
+<main style="display: flex; gap: 2rem;">
+
+  <aside style="width: 220px;">
+    <section>
+      <h3>Menú</h3>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Usuarios</a></li>
+      </ul>
+    </section>
+  </aside>
+
+  <section style="flex: 1;">
+    <h2>Panel de Administración</h2>
+    <p>Desde aquí puedes gestionar productos y usuarios.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Precio</th>
+          <th>Stock</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Teclado Mecánico</td>
+          <td>$49.990</td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>Mouse Gamer</td>
+          <td>$19.990</td>
+          <td>25</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  Panel administrativo - EP1
+</footer>
+
+</body>
+</html>
